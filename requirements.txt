@@ -1,0 +1,22 @@
+# Data Handling & Visualization
+numpy
+pandas
+matplotlib
+seaborn
+wordcloud
+tabulate
+tqdm
+
+# NLP & Machine Learning
+nltk
+spacy
+scikit-learn
+gensim
+datasets
+transformers
+torch
+
+# Utilities
+requests
+python-dotenv
+streamlit

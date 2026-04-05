@@ -1,0 +1,65 @@
+NLP & LLM PROJECT REPORT
+========================
+
+PART 1: TEXT PROCESSING & NORMALIZATION
+---------------------------------------
+* Task 1: Raw Text Cleaning 
+    - Applied lowercasing, punctuation removal, and numeric filtering. 
+    - Original vs Cleaned: Cleaning reduces noise so that words like "Recommended!" and "recommended" are treated as identical. 
+
+* Task 2: Tokenization & Stopwords 
+    - Tokenized text into individual word units. 
+    - Removed stopwords (e.g., 'the', 'is') to focus on high-value sentiment words. 
+    - Analysis: Compared text before vs after stopword removal and identified words that might be wrongly removed. 
+
+* Task 3: Stemming vs Lemmatization 
+    - Stemming (Porter): Fast, chops word endings. 
+    - Lemmatization (WordNet): Smarter, uses dictionary roots for linguistic correctness. 
+    - Reflection: Lemmatization is better for Chatbots due to correctness; Stemming is better for Search Engines due to speed.
+
+
+PART 2: TEXT REPRESENTATION
+---------------------------
+* Task 4: N-gram Modeling 
+    - Generated Unigrams, Bigrams, and Trigrams. 
+    - Reflection: Higher N-grams (like "highly recommended") provide better context than single words. 
+
+* Task 5: Vectorization Techniques 
+    - Applied Bag of Words (Count Vectorizer) and TF-IDF. 
+    - Reflection: TF-IDF is superior because it identifies feature importance and handles sparsity better. 
+
+
+PART 3: WORD EMBEDDINGS
+-----------------------
+* Task 6: Create Embeddings 
+    - Used pre-trained embeddings (Word2Vec/GloVe/FastText) to find similar words. 
+    - Tested word analogies: king - man + woman ≈ queen. 
+
+
+PART 4: LANGUAGE MODELS
+-----------------------
+* Task 8: Build a Simple N-gram Language Model 
+    - Built a Bigram model to predict the next word based on probability.
+    - Reflection: N-gram models fail on long sentences because they lack long-term context. 
+
+* Task 9: Mini LLM Conceptual Design 
+    - Pipeline: Tokenization -> Embedding Layer -> Sequence Modeling (Transformer) -> Output Prediction. 
+
+
+PART 5: GENERATIVE AI & LLMS
+----------------------------
+* Task 10: Explore LLM Capabilities 
+    - Tested Open-source (Llama/Mistral).
+    - Performed text generation, summarization, and QA.
+    - Comparison: Analyzed Quality, Speed, Cost, and Control. 
+
+* Task 11: Prompt Engineering 
+    - Designed prompts for summarization, classification, and creative writing.
+
+
+PART 6: CLASSIFICATION
+----------------------
+* Task 12: Build Two Classifiers 
+    - Approach A (Discriminative): Logistic Regression / SVM. 
+    - Approach B (Generative): Naive Bayes / LLM Prompting. 
+    - Reflection: Compared models based on Accuracy, Interpretability, and Data requirements. 

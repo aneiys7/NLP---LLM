@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# VS Code
+.vscode/
+*.code-workspace~
+
+# Data & outputs (large files)
+data/*.csv
+outputs/*.pkl
+outputs/*.model
+outputs/*.bin
+
+# Keep output images
+!outputs/*.png
+!outputs/*.json
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
